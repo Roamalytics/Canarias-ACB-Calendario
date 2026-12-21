@@ -1106,91 +1106,51 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:048393fb831be4d2e2d3@canarias-calendar
-DTSTAMP:20260915T154957Z
+DTSTAMP:20261221T130104Z
 X-GAME-KEY:event|ilerna-lleida-vs-la-laguna-tenerife
-DTSTART;TZID=Atlantic/Canary:20261205T170000
-DTEND;TZID=Atlantic/Canary:20261205T190000
-SUMMARY:ACB: iLERNA Lleida - Canarias
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:ACB: iLERNA Lleida - Canarias (hora por confirmar)
 LOCATION:Fuera de casa
 DESCRIPTION:Hora canaria. Fuente: cbcanarias.net\nhttps://cbcanarias.net/event/ilerna-lleida-vs-la-laguna-tenerife/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Mañana juega el Canarias
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT1H
-ACTION:DISPLAY
-DESCRIPTION:Reminder: El partido de Canarias es en 1 hora
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:495d07d84331f3333303@canarias-calendar
-DTSTAMP:20260915T154957Z
+DTSTAMP:20261221T130104Z
 X-GAME-KEY:event|la-laguna-tenerife-vs-kidsus-manresa
-DTSTART;TZID=Atlantic/Canary:20261211T200000
-DTEND;TZID=Atlantic/Canary:20261211T220000
-SUMMARY:ACB: Canarias - Kids&Us Manresa
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:ACB: Canarias - Kids&Us Manresa (hora por confirmar)
 LOCATION:Pabellón Santiago Martín\, La Laguna
 DESCRIPTION:Hora canaria. Fuente: cbcanarias.net\nhttps://cbcanarias.net/event/la-laguna-tenerife-vs-kidsus-manresa/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Mañana juega el Canarias
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT1H
-ACTION:DISPLAY
-DESCRIPTION:Reminder: El partido de Canarias es en 1 hora
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:edeba05332449a2c1a16@canarias-calendar
-DTSTAMP:20260915T154957Z
+DTSTAMP:20261221T130104Z
 X-GAME-KEY:event|la-laguna-tenerife-vs-fiatc-girona
-DTSTART;TZID=Atlantic/Canary:20261213T170000
-DTEND;TZID=Atlantic/Canary:20261213T190000
-SUMMARY:ACB: Canarias - FIATC Girona
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:ACB: Canarias - FIATC Girona (hora por confirmar)
 LOCATION:Pabellón Santiago Martín\, La Laguna
 DESCRIPTION:Hora canaria. Fuente: cbcanarias.net\nhttps://cbcanarias.net/event/la-laguna-tenerife-vs-fiatc-girona/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Mañana juega el Canarias
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT1H
-ACTION:DISPLAY
-DESCRIPTION:Reminder: El partido de Canarias es en 1 hora
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3b2c360c5956598a0d66@canarias-calendar
-DTSTAMP:20260915T154957Z
+DTSTAMP:20261221T130104Z
 X-GAME-KEY:event|valencia-basket-vs-la-laguna-tenerife-5
-DTSTART;TZID=Atlantic/Canary:20261220T113000
-DTEND;TZID=Atlantic/Canary:20261220T133000
-SUMMARY:ACB: Valencia Basket - Canarias
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:ACB: Valencia Basket - Canarias (hora por confirmar)
 LOCATION:Fuera de casa
 DESCRIPTION:Hora canaria. Fuente: cbcanarias.net\nhttps://cbcanarias.net/event/valencia-basket-vs-la-laguna-tenerife-5/
 STATUS:CONFIRMED
 TRANSP:OPAQUE
-BEGIN:VALARM
-TRIGGER:-P1D
-ACTION:DISPLAY
-DESCRIPTION:Reminder: Mañana juega el Canarias
-END:VALARM
-BEGIN:VALARM
-TRIGGER:-PT1H
-ACTION:DISPLAY
-DESCRIPTION:Reminder: El partido de Canarias es en 1 hora
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fcf7d440a87a63680b6c@canarias-calendar
